@@ -1,0 +1,3 @@
+D:\port\MovieApp\MovieApp\obj\Debug\net9.0-windows\MovieApp.csproj.AssemblyReference.cache
+D:\port\MovieApp\MovieApp\obj\Debug\net9.0-windows\App.g.cs
+D:\port\MovieApp\MovieApp\obj\Debug\net9.0-windows\MovieApp_MarkupCompile.cache
